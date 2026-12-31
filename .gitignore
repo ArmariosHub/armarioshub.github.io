@@ -1,0 +1,12 @@
+# Dados pessoais NUNCA vão para o repositório:
+*.xlsx
+*.xls
+*.csv
+backup*.json
+*backup*.json
+Gestao_Armarios*.json
+
+
+
+
+
